@@ -1,0 +1,24 @@
+## Visual Studio Build Outputs
+[Bb]in/
+[Obj]/
+[Log]/
+
+## Visual Studio Virtual Cache & User Settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## JetBrains Rider / Resharper files (jika pakai tool tambahan)
+.idea/
+*.sln.DotSettings.user
+
+## Backup & Test Files
+*.bak
+*.log
+*.tmp
+
+## Packages folders (NuGet packages bisa di-restore otomatis, jadi tidak perlu di-push)
+packages/
+!packages/repositories.config
